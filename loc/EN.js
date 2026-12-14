@@ -12,8 +12,8 @@ AddLanguage('EN','english',{
 	"golden cookie": "/",
 	"grandmapocalypse": "/",
 	"%1 cookie": [
-		"%1 cookie",
-		"%1 cookies"
+    "%1 rat",
+    "%1 rats"
 	],
 	"%1 sugar lump": [
 		"%1 sugar lump",
